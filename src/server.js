@@ -9,7 +9,7 @@ const app = express();
 app.use(cors({
     origin: [
         "http://localhost:5173", 
-        "https://hilarious-sprinkles-e72cb0.netlify.app/"
+        "https://hilarious-sprinkles-e72cb0.netlify.app"
     ]
 }));
 
